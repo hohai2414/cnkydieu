@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Timekeeping Pro</title>
+    <!-- Simple CSS Reset & Variables -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="app" class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fa-solid fa-clock"></i> <span>HR TimeKeeper</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-item active" data-view="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i> Dashboard
+                </a>
+                <a href="#checkin" class="nav-item" data-view="checkin">
+                    <i class="fa-solid fa-fingerprint"></i> Chấm công
+                </a>
+                <a href="#requests" class="nav-item" data-view="requests">
+                    <i class="fa-solid fa-paper-plane"></i> Gửi Yêu cầu
+                </a>
+                <a href="#timesheet" class="nav-item" data-view="timesheet">
+                    <i class="fa-solid fa-calendar-days"></i> Bảng công
+                </a>
+                <div class="nav-divider"></div>
+                <a href="#employees" class="nav-item" data-view="employees">
+                    <i class="fa-solid fa-users"></i> Nhân sự (HR)
+                </a>
+                <a href="#settings" class="nav-item" data-view="settings">
+                    <i class="fa-solid fa-gear"></i> Cấu hình
+                </a>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">NV</div>
+                <div class="info">
+                    <span class="name">Nguyễn Văn A</span>
+                    <span class="role">Nhân viên</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h2 id="page-title">Tổng quan</h2>
+                <div class="actions">
+                    <button class="btn-icon"><i class="fa-regular fa-bell"></i></button>
+                    <button class="btn-primary" id="quick-checkin-btn">Chấm công ngay</button>
+                </div>
+            </header>
+
+            <div id="view-container" class="view-container">
+                <!-- Content injected via JS here -->
+                <div class="loading">Đang tải dữ liệu...</div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Core App Logic -->
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
